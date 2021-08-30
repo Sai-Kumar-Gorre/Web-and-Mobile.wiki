@@ -37,4 +37,43 @@ and synced them to the remote repository
 
 ### 4. Create an HTML document named "index.html" and place it in the source folder
 
+I have created a html file and placed it in the source folder
 
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture6.png)
+
+### 5. Write about your repository in README.MD file
+
+I have written about my repository in readme.md file
+
+### 6. Create a wiki page for your first ICP(Web_ICP1) and explain what you did in your first ICP (use the screenshots took in step3)
+
+I have created a wiki page for the first ICP
+
+### 7. Create a branch for your repo and make a pull request
+
+I have created a branch with the name branch1 and created a pull request
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture7.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture8.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture9.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture10.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture11.png)
+
+### 8. Create an issue and describe your pull request 
+
+I have created an issue and described the pull request
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture12.png)
+
+### 9. Sync both local repositories with the source and documentation folders with the remote repository
+
+I have synced both local and remote repository with source and documentation folder.
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture13.png)
+
+### 10.Fork any existing repository (Ex: https://github.com/angular/angular)
+
+I have forked the angular repository using the given GitHub link.
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture14.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/Wiki_Images/Picture15.png)
