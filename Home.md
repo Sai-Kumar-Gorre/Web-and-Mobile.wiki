@@ -6,6 +6,8 @@
 
 ### Email       : sgycf@umsystem.edu
 
+### Video Link :https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=5a1fd489-85ae-41db-a86c-ad950024b478
+
 
 
 ### 1. Show that you have WebStorm installed on your machine
