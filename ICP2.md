@@ -25,4 +25,10 @@ The output has all the tags, clickable image and the video playing options.
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture4.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture5.png)
 
+## Task-2
 
+### Download the Source Code and run the starter code given in the 'Inclass' folder with WebStorm2.As shown in ImageI, add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google.
+
+To do this task I have created a new CSS file for adding the recently opened tabs which is as follows
+
+Added the corresponding CSS file to the HTML Document and also added
