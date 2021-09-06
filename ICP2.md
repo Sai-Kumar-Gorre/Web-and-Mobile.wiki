@@ -31,4 +31,20 @@ The output has all the tags, clickable image and the video playing options.
 
 To do this task I have created a new CSS file for adding the recently opened tabs which is as follows
 
-Added the corresponding CSS file to the HTML Document and also added
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture6.png)
+
+Added the corresponding CSS file to the HTML Document and also added photograph and notification icon
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture7.png)
+
+Added recently opened tabs using the CSS file
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture8.png)
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture9.png)
+
+### Output
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture10.png)
+
+
