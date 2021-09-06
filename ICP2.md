@@ -47,4 +47,26 @@ Added recently opened tabs using the CSS file
 
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture10.png)
 
+## Task-3
+
+create a 'cube-shaped color grid' using HTML <div>, <span> elements and CSS elements
+
+• Each color grid should be 70 × 70
+
+• The cube should be center-aligned
+
+• No mandatory of colors (you can choose colors you like)
+
+Using the below HTML and CSS file i have created a 3*3 cube with multiple colors.
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture11.png)
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture12.png)
+
+### Output
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP2/Documentation/Picture13.png)
+
+
+
 
