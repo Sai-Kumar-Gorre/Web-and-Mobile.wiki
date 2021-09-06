@@ -1,1 +1,1 @@
-Hello and welcome to ICP2
+# Welcome to the Web-and-Mobile ICP2 wiki!
