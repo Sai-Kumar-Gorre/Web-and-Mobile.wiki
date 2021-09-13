@@ -21,7 +21,7 @@ Below is the screenshot of the working code of Javascript.
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture5.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture6.png)
 
-### Output
+### Output:
 Below is the screenshot of the initial screen of the web page.
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture7.png)
 
@@ -43,7 +43,7 @@ Below is the screenshot of the working code of CSS.
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture11.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture12.png)
 
-### Output
+### Output:
 
 Below is the screenshot of Webpage.
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture13.png)
