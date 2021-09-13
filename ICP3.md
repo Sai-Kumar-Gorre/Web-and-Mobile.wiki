@@ -15,7 +15,7 @@ Below is the screenshot of the working code of CSS
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture2.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture3.png)
 
-Below is the screenshot of the working code of CSS 
+Below is the screenshot of the working code of Javascript 
 
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture4.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP3/Documentation/Picture5.png)
