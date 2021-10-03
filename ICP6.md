@@ -14,4 +14,36 @@
 
 Below are the screenshots of working Code
 
+1.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture1.PNG)
+
+2.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture2.PNG)
+
+3.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture3.PNG)
+
+4.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture4.PNG)
+
+
+**Output**
+
+Below are the screenshots of the output
+
+1.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture5.PNG)
+
+2.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture6.PNG)
+
+3.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture7.PNG)
+
+4.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture8.PNG)
+
+5.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP6/Documentation/Picture9.PNG)
+
 
