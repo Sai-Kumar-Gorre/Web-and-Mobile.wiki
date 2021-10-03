@@ -11,3 +11,7 @@
 * The necessary fields like the ingredients, calories, website link, images and with the locations of the restaurants are displayed in the UI.
 
 * Links to get the detailed recipe and maps for the location is also displayed on the UI.
+
+Below are the screenshots of working Code
+
+
