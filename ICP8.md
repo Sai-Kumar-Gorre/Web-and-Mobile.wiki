@@ -40,6 +40,8 @@ Below is the Logic for the Main screen Layout, where we are comparing the creden
 
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture2.png)
 
+### Home Page
+
 Below is the screenshot of activity_home.xml where we have designed a welcome message and the logout button.
 
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture3.png)
