@@ -32,13 +32,33 @@ e. When clicked on the 'LOGOUT' button, the screen should navigate to the login 
 
 ### Main(Login Page)
 
+Below is the screenshot of activity_main.xml used for the Main page design. I have designed it using the drag and drop option and the XML code.
 
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture1.png)
+
+Below is the Logic for the Main screen Layout, where we are comparing the credentials entered by the user with the original credentials and redirecting the user to the home screen if the credentials are matched else we are displaying the error message "The username and password combination is incorrect." for the Invalid credentials and the the message "Please enter a value for the username and password." for the empty credentials.
+
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture2.png)
+
+Below is the screenshot of activity_home.xml where we have designed a welcome message and the logout button.
+
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture3.png)
+
+Below is the screenshot of the code for the home screen logic where a welcome message & a logout button is displayed. When the user clicks on the logout button we are redirecting the user back to the main screen.
+
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture4.png)
-![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture5.png)
-![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture6.png)
+
+**Output**
+
+Firstly we have tried with the correct username and password and was able to log in, and when we clicked the logout button we are redirected to the main screen.
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture5.png)![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture6.png)
+
+Below is the screenshot when we have entered the wrong credentials, the application is giving an error message "The username and password combination is incorrect."
+
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture7.png)
+
+Below is the screenshot when we are trying to login with the empty credentials, the application is giving the error "Please enter a value for the username and password.
+
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP8/documentation/Picture8.png)
 
