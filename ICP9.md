@@ -1,6 +1,6 @@
 # Welcome to ICP9
 
-My Pizza: Pizza ordering app
+### My Pizza: Pizza ordering app
 
 1.Understand the starter code given for ordering coffee and make a simple mobile application to order a pizza with the following requirements.
 
