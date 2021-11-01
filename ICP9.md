@@ -40,13 +40,26 @@ The OrderSummaryActivity and main activity are added to the manifest so that int
 
 createOrderSummaryMessage and calculatePrice functions  process the user inputs to calculate the price of the pizza based on which toppings options user has selected. For this app, we have made few changes from the coffee app use case.
 
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture1.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture2.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture3.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture4.jpeg)
+
 ### Summary and Order
 
 The activity_order_summary.xml has the UI for the summary and the OrderSummaryActivity.java has the logic for the summary. When you click the summary button on main activity you will be redirected to summary activity and onCreate is called. In onCreate, an intent is used to get the data shared from the main page order form. This data is displayed by setting a text view with the data. Clicking the order button on the main page calls the goToOrder function in the java file when you click the order button, sendEmail is called. Send email takes some input values like name, email entered in the main screen and the summary mentioned before to create a string that can be parsed into the address, subject, and body portions of the email. This string is used with an implicit intent to switch from the main activity, open any email client, and start an email with address, subject, and body filled out with the shared data.
 
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture5.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture6.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture7.jpeg)
+
 ## Output
 
 Below are the screenshots of the output where the user can order the pizza with the choice of their topping and order the pizza.
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture8.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture9.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP9/Documentation/picture10.jpeg)
 
 
 
