@@ -21,3 +21,13 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 * First i have created two Empty Activities and each activity consist of files with extensions .java and .xml
 
 * Mainactivity.java, activity_main.xml is used for the welcome page activity, for order page and summary we have created another set of XML and java files OrderSummaryActivity.java and activity_order_summery.xml.
+
+* In all the xml files we have used drag and drop for the required fields(like buttons, checkbox, customer name, radio buttons) into the layout that are to be displayed on the Mobile Application and aligned all the fields on the application.
+
+* The welcome page  application consist of two user input fields for the user to enter the name and Email address. It also consists of choice of topping, can select number of pizza's needed.
+
+* when the user doesnot provide the name of Email the application will throw an error to enter the Input. 
+
+* Once the user enters the input and selects the toppings of their choice and clicks on summary, we have calculated the summary price for the order.
+
+* We have also added a button to go back to the order and place the order. An Email confirmation will be sent to the Email provided by the customer in the main page.
