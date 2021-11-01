@@ -32,6 +32,8 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 * We have also added a button to go back to the order and place the order. An Email confirmation will be sent to the Email provided by the customer in the main page.
 
-# Source Code
-## Main Page
+### Main Page
 
+The MainActivity.java has the logic and activity_main.xml has the UI for the main activity. Here we have used the drag and drop and the XML code to design the main Page. We have added the buttons, user input fields, check boxes etc.
+
+The OrderSummaryActivity and main activity are added to the manifest so that intents can be used to switch between the activities and pass data between them. In the function, you use an explicit intent to switch to the summary activity and to send data from the input form and the getOrderSummaryMessage function to the summary page.
