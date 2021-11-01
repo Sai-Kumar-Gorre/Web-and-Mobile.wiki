@@ -10,7 +10,7 @@ b.Add two more options for the toppings.
 
 c.Create the 'ORDER' and 'SUMMARY' buttons beside to each other.
 
-d.When clicked on 'SUMMARY' button, the summary should display in a new activity in a List Viewe.When clicked on 'GO TO ORDER' button, the screen should navigate back to order screen
+d.When clicked on 'SUMMARY' button, the summary should display in a new activity in a List View. When clicked on 'GO TO ORDER' button, the screen should navigate back to order screen
 
 e.When clicked on 'ORDER' button, an option to send an email with the summary of the order should be displayed as follows
 
@@ -26,7 +26,7 @@ e.When clicked on 'ORDER' button, an option to send an email with the summary of
 
 * The welcome page  application consist of two user input fields for the user to enter the name and Email address. It also consists of choice of topping, can select number of pizza's needed.
 
-* when the user doesnot provide the name of Email the application will throw an error to enter the Input. 
+* when the user does not provide the name of Email the application will throw an error to enter the Input. 
 
 * Once the user enters the input and selects the toppings of their choice and clicks on summary, we have calculated the summary price for the order.
 
