@@ -37,7 +37,28 @@ EarthquakeActivity has a AsyncTask which makes the network call to the API to ge
 An adapter takes the data from the Earthquake list and converts each item into a view that is placed in the group view, which can be diplayed to the user.
 
 
-### TODO - 1: Below is the screenshot of the code change to make a new URL and make a request.
+### TODO - 1:
+Below is the screenshot of the code change to make a new URL and make a request.
+
+### TODO - 2:
+Below is the screenshot of the code change to read the data from URL connection and store it as a string
+
+### TODO - 3:
+Below is the screenshot of the code change to parse the JSON Response obtained in TODO 2 to extract the values of magnitude, place, time, URL for every earthquake and returning a corresponding Earthquake object.
+
+### TODO - 4:
+Below is the screenshot of the code change to create a new intent to view the earthquake URI and send the intent to launch a new activity.
 
 
+### TODO - 5:
+Below is the screenshot of the code change to add the internet permissions.
+
+## OUTPUT: 
+
+* Below are the screenshots of the output, We can see the Main screen Earthquake report of all the earthquakes with the data like the magnitude on the left side, place, date, time.
+
+* When the user clicks on one of the earthquake list, he/she will be directed to the USGS website for more details.
+
+
+ 
     
