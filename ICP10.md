@@ -32,32 +32,46 @@ In this ICP we are Developing an Earthquake ICP which has the list of earthquake
 
 Below is the screenshot of the Earthquake class describing the earthquake object
 
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture1.png)
+
 EarthquakeActivity has a AsyncTask which makes the network call to the API to get the earthquake data and updates the user interface with the same data.
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture2.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture3.png)
 
 An adapter takes the data from the Earthquake list and converts each item into a view that is placed in the group view, which can be diplayed to the user.
 
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture4.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture5.png)
 
 ### TODO - 1:
 Below is the screenshot of the code change to make a new URL and make a request.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture6.png)
 
 ### TODO - 2:
 Below is the screenshot of the code change to read the data from URL connection and store it as a string
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture7.png)
 
 ### TODO - 3:
 Below is the screenshot of the code change to parse the JSON Response obtained in TODO 2 to extract the values of magnitude, place, time, URL for every earthquake and returning a corresponding Earthquake object.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture8.png)
 
 ### TODO - 4:
 Below is the screenshot of the code change to create a new intent to view the earthquake URI and send the intent to launch a new activity.
-
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture9.png)
 
 ### TODO - 5:
 Below is the screenshot of the code change to add the internet permissions.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture10.png)
 
 ## OUTPUT: 
 
 * Below are the screenshots of the output, We can see the Main screen Earthquake report of all the earthquakes with the data like the magnitude on the left side, place, date, time.
 
 * When the user clicks on one of the earthquake list, he/she will be directed to the USGS website for more details.
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture11.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture12.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP10/Documentation/Picture13.png)
 
 
  
