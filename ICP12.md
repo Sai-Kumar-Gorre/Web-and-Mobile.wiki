@@ -42,9 +42,10 @@ Below are the the working Code screenshots.
 
 ## Output
 
-Below are the screenshots of the output, We can see the employer and employee activity on the home page and the user lands into the appropriate forms when they click on these buttons and the user can fill the forms and save the records to the database.
+Below are the screenshots of the output, We can see the employer and employee activity on the home page and the user lands into the appropriate forms when they click on these buttons and the user can fill the forms and save the records to the database and can see the saved records using the search button.
 
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture7.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture8.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture9.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture10.png)
+
