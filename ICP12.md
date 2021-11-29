@@ -98,22 +98,23 @@ Below are the code screenshots of the SignupActvity:
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture24.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture25.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture26.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture27.png)
 
 ## Output
 
 Below are the output screenshots of the application. The home page of the application consists of the  buttons 'signin' and 'signup'. Already registered users can directly login into the application using their credentials and new users need to click on the signup button here.
 
-![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture27.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture28.png)
 
 Once we click on the signup button, we will get redirected to the below page where we need to fill the fields like Firstname, Lastname, Email, and password. On clicking the camera button the user can add the profile picture and the user can select the pictures present in the Gallery or he can capture the one by by using the camera option.
 
-![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture28.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture29.png)
 
 
 Once we signup for the application we will be redirected to sign in page where we need to enter our Email and password used during the signup and then we need to click on the sign in button.We can use the 'forgot password' option to send necessary details for changing the password to the user.
 
-![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture30.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture31.png)
 
 Once we sign in into the application we can save our name and phone number.
 
-![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture29.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture30.png)
