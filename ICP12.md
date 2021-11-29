@@ -49,3 +49,35 @@ Below are the screenshots of the output, We can see the employer and employee ac
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture9.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture10.png)
 
+## Firebase:
+
+1.Open the use case 'Firebase' provided in source code and understand how the control flows from source code to UI
+
+2.Add  the following functionalities to the app:
+
+•Log out
+
+•Delete feature
+
+## Source Code
+
+* In the HomeActivity.java file we have added the functionality for Logout button. When clicked on the logout button we will get redirected from home page to sign in page.
+
+* Below are the screenshots of the code where we have added the the logout and the delete feature to the application.
+
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture11.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture12.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture13.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture14.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture15.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP12/Picture16.png)
+
+The below are the output screenshots of the application. The home page of the application consists of two buttion 'signin' and 'signup'. Already registered users can directly login into the application using their credentials and new users need to click on the signup button here.
+
+Once we click on the signup button then it will get redirected to the below page where we need to fill the fields like Firstname, Lastname, Email, and password. There is an option to add the profile picture and the user can select the pictures present in the Gallery or he can capture the one by by using the camera option.
+
+Once we signup for the application we will be redirected to sign in page where we need to enter our Email and password used during the signup and then we need to click on the sign in button
+
+Once we sign in into the application we can save our name and phone number.
+
+If we forgot our password 'forgot password' option can be used to send necessary details for changing the password to the user.
