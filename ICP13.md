@@ -38,8 +38,7 @@
 
 Below are the output screenshots of the output where application gives a hello message and the user has to respond with the hello message to continue the conversation, the application gives the appropriate reply based on the keywords present in the user's question.
 
-https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP13/Documentation/Output1.jpeg
-https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP13/Documentation/output2.jpeg
-
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP13/Documentation/Output1.jpeg)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP13/Documentation/output2.jpeg)
 
 
