@@ -16,6 +16,7 @@ as shown in the image
 * After clicking on the create event button the application will take the user to the launch page with the given details.
 * Here we can modify the details of the event.
 * Once we save the event it will ask the user to send the event to guests.
+* Here we have also created a APK file for the application.
 * Below are the working screenshots of the java and XML code
 
 ### Sample Calender
@@ -40,6 +41,7 @@ Below are the screenshots of output for the application.
 * Here we can see the calendar where the user can select on the date
 * The notification on the notification bar and the message is displayed once the notification is opened.
 * The user can create the event and send it to the guest.
+* In the last a APK file is created for the application.
 
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP14/output1.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP14/output2.png)
@@ -47,3 +49,4 @@ Below are the screenshots of output for the application.
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP14/output3_2.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP14/output4.png)
 ![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP14/output5.png)
+![](https://github.com/Sai-Kumar-Gorre/Web-and-Mobile/blob/main/ICP14/apk.png)
